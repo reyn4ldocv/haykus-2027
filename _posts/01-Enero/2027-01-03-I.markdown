@@ -4,6 +4,6 @@ title:      " Enero 03, 2027 "
 date:       2027-01-03 00:00:00 +0000
 category:   Enero
 ---
-Cayó una rama 
-de hojas amarillentas, 
-ruido y silencio.
+    Cayó una rama 
+    de hojas amarillentas, 
+    ruido y silencio.
