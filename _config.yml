@@ -13,12 +13,12 @@
 # you will see them accessed via {{ site.title }}, {{ site.email }}, and so on.
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
-title: Estrofario para Daniela
+title: Haykus 2027
 email: reyn4ldocv@gmail.com
 description: >- # this means to ignore newlines until "baseurl:"
   Un conjunto de estrofas entre el 28 de setiembre del 2025 hasta el 27 de setiembre del 2026.
   Dedicado para Daniela...
-baseurl: "/estrofario" # the subpath of your site, e.g. /blog
+baseurl: "/haykus-2027" # the subpath of your site, e.g. /blog
 url: "https://reyn4ldocv.github.io/" # the base hostname & protocol for your site, e.g. http://example.com
 #twitter_username: jekyllrb
 github_username:  reyn4ldocv
