@@ -63,16 +63,6 @@
         
     </div>
   
-    <ul>
-  {% for post in site.posts %}
-    <li>
-      <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
-      <time datetime="{{ post.date | date_to_xmlschema }}">
-        {{ post.date | date: "%Y-%m-%d" }}
-      </time>
-    </li>
-  {% endfor %}
-</ul>
 
   <!-- Footer -->
   {% include footer.html %}
@@ -210,7 +200,7 @@ function w3_close() {
                         if (currentFullDate >= startDate && currentFullDate <= endDate) {
                           ahref = document.createElement('a');
                           ahref.innerHTML = day; 
-                          ahref.href = '{{site.baseurl}}/' + monthName + "/" + monthLabel + "/" + dayLabel + "/I.html"; 
+                          ahref.href = '{{site.baseurl}}/' + monthName + '/' + year + "/" + monthLabel + "/" + dayLabel + "/I.html"; 
                           dayDiv.appendChild(ahref); 
                           dayDiv.classList.add('in-range');
                         } else {
