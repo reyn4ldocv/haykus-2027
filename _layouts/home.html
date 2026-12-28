@@ -200,7 +200,7 @@ function w3_close() {
                         if (currentFullDate >= startDate && currentFullDate <= endDate) {
                           ahref = document.createElement('a');
                           ahref.innerHTML = day; 
-                          ahref.href = '{{site.baseurl}}/' + monthName + '/' + year + "/" + monthLabel + "/" + dayLabel + "/I.html"; 
+                          ahref.href = '{{site.baseurl}}/rey-' + monthName + '/' + year + "/" + monthLabel + "/" + dayLabel + "/I.html"; 
                           dayDiv.appendChild(ahref); 
                           dayDiv.classList.add('in-range');
                         } else {
