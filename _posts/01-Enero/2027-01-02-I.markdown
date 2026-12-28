@@ -2,5 +2,9 @@
 layout:     poema
 title:      " Enero 02, 2027 "
 date:       2027-01-02 00:00:00 +0000
-category:   Enero-2027
+category:   Enero
 ---
+    Soplan los vientos, 
+    el bambuzal se mece, 
+    crujidos y ecos
+
